@@ -18,6 +18,13 @@ public class HolaMundo {
         
         a2.imprimir();
         
+        Estudiante a3 = new Estudiante();
+        a2.nombre = "Luka";
+        a2.apellido = "Clavijo";
+        a2.cedula = 54543;
+        
+        a3.imprimir();
+        
         Maestro m1 = new Maestro();
         m1.nombre = "Alicia";
         m1.telefono = "09999999";
