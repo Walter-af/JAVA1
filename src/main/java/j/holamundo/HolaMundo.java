@@ -19,9 +19,9 @@ public class HolaMundo {
         a2.imprimir();
         
         Estudiante a3 = new Estudiante();
-        a2.nombre = "Luka";
-        a2.apellido = "Clavijo";
-        a2.cedula = 54543;
+        a3.nombre = "Luka";
+        a3.apellido = "Clavijo";
+        a3.cedula = 54543;
         
         a3.imprimir();
         

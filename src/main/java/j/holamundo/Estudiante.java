@@ -5,6 +5,13 @@ public class Estudiante {
     String apellido;
     int cedula;
     
+    Estudiante(){
+        
+    }
+    Estudiante (String nombre,String apellido){
+        
+    }
+    
     public void imprimirCedula(){
         System.out.println("Su cedula: " + cedula);
     }
